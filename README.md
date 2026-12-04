@@ -1,8 +1,7 @@
 # INNERG RESEARCH
 
-The public research library of INNERG INTEL. The inaugural working paper,
-IGRP-001, is presented as an **author review copy**, not a final or
-peer-reviewed edition.
+The public research library of INNERG INTEL. The inaugural research paper,
+IGRP-001, is published as the **author-approved first edition**.
 
 - Library: `index.html`
 - Online reader: `publications/igrp-001/index.html`
