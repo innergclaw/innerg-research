@@ -103,3 +103,4 @@
 /* Paper reader: table of contents lives in the site sidebar now */
 .reader-grid{display:block}
 .paper-text{max-width:75ch}
+.side-nav .side-label-first{margin-top:.35rem}
