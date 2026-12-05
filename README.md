@@ -19,3 +19,7 @@ issued the custom-domain certificate. Hosting is GitHub Pages only.
 ## Editorial links
 
 Link visible mentions of the author, Nasirr Mayo, to [NAS ~ Hub](https://nasirr.innergintel.study). Keep the original approved PDF unchanged unless updating that edition separately.
+
+## Layout
+
+The library and the IGRP-001 reader share a sticky sidebar (960px and up) that becomes a drawer behind a Menu button on smaller screens. Behavior lives in `assets/nav.js`. The footer uses the existing INNERG Pulse sign-up page and the INNERG Newsletter Substack embed. The display face is a Latin subset of Fraunces (SIL OFL) in `assets/fonts/`.
