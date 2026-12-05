@@ -168,7 +168,7 @@
         m.id = 'ig-foot';
         m.classList.add('ig-foot');
         m.setAttribute('aria-label', 'INNERG INTEL');
-        m.innerHTML = built.innerHTML;
+        m.replaceChildren.apply(m, Array.from(built.childNodes));
         root.classList.add('ig-has-foot');
       } else renderSide(m, m.querySelector('[data-innerg-local="before"]'), m.querySelector('[data-innerg-local="after"]'));
     });
