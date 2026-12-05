@@ -104,3 +104,7 @@
 .reader-grid{display:block}
 .paper-text{max-width:75ch}
 .side-nav .side-label-first{margin-top:.35rem}
+
+/* Expanded IGRP-001 decision tables contain prose, not numeric values. */
+#scorecard .research-figure td{text-align:left;font-variant-numeric:normal;overflow-wrap:anywhere}
+#scorecard .research-figure th{vertical-align:top;width:29%;overflow-wrap:anywhere}
