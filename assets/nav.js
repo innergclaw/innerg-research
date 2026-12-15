@@ -6,7 +6,8 @@
   const content = document.getElementById("content");
   const toTop = document.getElementById("to-top");
   const topbar = document.querySelector(".topbar");
-  const narrow = window.matchMedia("(max-width: 959.98px)");
+  const compactContents = window.matchMedia("(max-width: 850px)");
+  const contents = document.querySelector(".reader-contents");
   if (!side || !openBtn) return;
 
   function setOpen(open, restoreFocus) {
@@ -31,18 +32,27 @@
   side.addEventListener("click", (e) => {
     if (isOpen() && e.target.closest("a")) setOpen(false);
   });
-  narrow.addEventListener("change", () => { if (!narrow.matches && isOpen()) setOpen(false); });
+  function fitContents() {
+    if (contents) contents.open = !compactContents.matches;
+  }
+  fitContents();
+  compactContents.addEventListener("change", fitContents);
+  contents?.addEventListener("click", (e) => {
+    if (compactContents.matches && e.target.closest("a")) contents.open = false;
+  });
 
   // Opening a section from the menu also opens its details panel.
   function openTarget() {
-    const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    let id;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+    const el = document.getElementById(id);
     if (el && el.tagName === "DETAILS") el.open = true;
   }
   window.addEventListener("hashchange", openTarget);
   openTarget();
 
   // Current section marker, driven by what is on screen.
-  const links = [...side.querySelectorAll("a[data-spy]")];
+  const links = [...document.querySelectorAll("a[data-spy]")];
   const targets = new Map();
   for (const a of links) {
     const el = document.getElementById(a.dataset.spy);

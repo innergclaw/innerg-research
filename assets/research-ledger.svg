@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 520" fill="none">
+  <title>Abstract editorial illustration of capital and infrastructure</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1440" y2="520" gradientUnits="userSpaceOnUse"><stop stop-color="#211817"/><stop offset="1" stop-color="#40201d"/></linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2=".4" gradientUnits="objectBoundingBox"><stop stop-color="#d6b993"/><stop offset="1" stop-color="#ad4f42"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" stroke="#e5b88e" stroke-opacity=".17"/></pattern>
+    <pattern id="fine" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 9 9 0" stroke="#e8c19a" stroke-opacity=".18"/></pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1440v520H0z"/><path fill="url(#grid)" d="M0 0h1440v520H0z"/>
+  <circle cx="970" cy="245" r="192" fill="#74372f" stroke="#efbf91" stroke-opacity=".55"/>
+  <circle cx="970" cy="245" r="160" fill="url(#fine)" stroke="#efbf91" stroke-opacity=".53"/>
+  <circle cx="970" cy="245" r="122" stroke="#efbf91" stroke-opacity=".53"/>
+  <path d="M970 31v432M754 245h432" stroke="#efbf91" stroke-opacity=".45"/>
+  <path d="M0 460h260l129-100h160l121-122h137l176-123h174l153-115M0 489h268l134-100h162l121-122h131l177-123h175l185-144M0 518h280l136-100h161l123-122h130l176-123h176l225-173" stroke="#b86e59" stroke-width="1.5"/>
+  <path d="M0 418h226l136-104h160L651 186h139l175-126h163l80-60" stroke="url(#band)" stroke-width="5"/>
+  <path d="M0 429h231l136-104h160l128-128h139l175-126h164l94-71" stroke="#d9ad81" stroke-opacity=".75"/>
+  <g fill="#f0c7a0"><circle cx="362" cy="314" r="6"/><circle cx="651" cy="186" r="6"/><circle cx="965" cy="60" r="6"/><circle cx="970" cy="245" r="5"/></g>
+  <path d="M42 43h132m-132 0v83m1356 351h-132m132 0v-83" stroke="#ebbd95" stroke-opacity=".54"/>
+</svg>
